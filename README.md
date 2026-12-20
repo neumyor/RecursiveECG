@@ -1,5 +1,7 @@
 # RecursiveECG
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25438209.svg)](https://doi.org/10.5281/zenodo.25438209)
+
 RecursiveECG is a time-series tool-use harness built on the Python Claude Code SDK.
 It helps an agent work through a time-series task with references, data exploration, a problem contract, iterative tool building, evidence review, and a final summary.
 
@@ -12,7 +14,7 @@ This repository is the official implementation of the KDD 2027 paper:
 > In *Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD '27)*, San Jose, CA, USA, 2027.
 > DOI: [10.1145/3862868.3871617](https://doi.org/10.1145/3862868.3871617)
 
-The archived release of this code is available on Zenodo (see the DOI badge of the latest release).
+The archived release of this code (v1.0.0) is available on Zenodo: [10.5281/zenodo.25438209](https://doi.org/10.5281/zenodo.25438209).
 
 ## Datasets
 
