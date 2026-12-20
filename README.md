@@ -5,6 +5,27 @@ It helps an agent work through a time-series task with references, data explorat
 
 It is not a leaderboard or model-comparison framework. The goal is a structured, auditable problem-solving workflow.
 
+This repository is the official implementation of the KDD 2027 paper:
+
+> **Failures Reveal What Metrics Miss: An Evidence-Driven Agent for Recursive Refinement of ECG Classifiers**
+> Jinliang Deng, Yiming Niu, Yibo Pan, Zhiqi Shao, Qin Luo, and Yongxin Tong.
+> In *Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD '27)*, San Jose, CA, USA, 2027.
+> DOI: [10.1145/3862868.3871617](https://doi.org/10.1145/3862868.3871617)
+
+The archived release of this code is available on Zenodo (see the DOI badge of the latest release).
+
+## Datasets
+
+The paper evaluates RecursiveECG on three public 12-lead ECG multi-label diagnostic datasets. The datasets are not redistributed in this repository; download them from their original sources and upload them to the harness through **Raw Data Zip** (see [Using The UI](#using-the-ui)).
+
+| Dataset | Source | Split used in the paper (train / val / test) | Labels |
+|---|---|---|---|
+| PTB-XL | [PhysioNet](https://physionet.org/content/ptb-xl/) | official folds 1-8 / 9 / 10 (17,441 / 2,193 / 2,203) | 5 diagnostic superclasses |
+| Georgia | [PhysioNet/CinC Challenge 2020](https://physionet.org/content/challenge-2020/) | record groups 3-11 / 2 / 1 (4,946 / 581 / 599) | 7 |
+| CPSC2018 | [China Physiological Signal Challenge 2018](http://2018.icbeb.org/Challenge.html) | fixed 60 / 20 / 20 split (4,126 / 1,375 / 1,376) | 9 |
+
+The full RecursiveECG configuration reported in the paper corresponds to the `NOD-KGR-KTL-CRV-SUB-ADA` profile; the ablations correspond to the other registered profiles listed in [Ablation Variants](#ablation-variants).
+
 ## Quick Start
 
 ### 1. Install Prerequisites
@@ -276,3 +297,23 @@ Training support is optional and not needed for normal use.
 uv sync --extra training
 uv run ts-harness training-template
 ```
+
+## Citation
+
+If you find this code useful, please cite:
+
+```bibtex
+@inproceedings{deng2027recursiveecg,
+  title     = {Failures Reveal What Metrics Miss: An Evidence-Driven Agent for Recursive Refinement of ECG Classifiers},
+  author    = {Deng, Jinliang and Niu, Yiming and Pan, Yibo and Shao, Zhiqi and Luo, Qin and Tong, Yongxin},
+  booktitle = {Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1 (KDD '27)},
+  year      = {2027},
+  address   = {San Jose, CA, USA},
+  publisher = {ACM},
+  doi       = {10.1145/3862868.3871617}
+}
+```
+
+## License
+
+This project is released under the [MIT License](LICENSE).

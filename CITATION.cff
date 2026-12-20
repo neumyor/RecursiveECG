@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "RecursiveECG"
+type: software
+license: MIT
+repository-code: "https://github.com/neumyor/RecursiveECG"
+authors:
+  - {family-names: Deng, given-names: Jinliang, affiliation: Beihang University}
+  - {family-names: Niu, given-names: Yiming, affiliation: Beihang University}
+  - {family-names: Pan, given-names: Yibo, affiliation: Beihang University}
+  - {family-names: Shao, given-names: Zhiqi, affiliation: Chongqing University}
+  - {family-names: Luo, given-names: Qin, affiliation: Fuwai Hospital}
+  - {family-names: Tong, given-names: Yongxin, affiliation: Beihang University}
+preferred-citation:
+  type: conference-paper
+  title: "Failures Reveal What Metrics Miss: An Evidence-Driven Agent for Recursive Refinement of ECG Classifiers"
+  authors:
+    - {family-names: Deng, given-names: Jinliang}
+    - {family-names: Niu, given-names: Yiming}
+    - {family-names: Pan, given-names: Yibo}
+    - {family-names: Shao, given-names: Zhiqi}
+    - {family-names: Luo, given-names: Qin}
+    - {family-names: Tong, given-names: Yongxin}
+  collection-title: "Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.1 (KDD '27)"
+  publisher: {name: ACM}
+  conference: {name: "KDD '27", city: San Jose, country: US}
+  doi: "10.1145/3862868.3871617"
+  year: 2027

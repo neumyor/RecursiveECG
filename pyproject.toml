@@ -3,6 +3,8 @@ name = "harnessing-ts"
 version = "0.1.0"
 description = "Python backend for a time-series tool-use harness built on Claude Code SDK."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = [
   "anyio>=4.9,<4.11",

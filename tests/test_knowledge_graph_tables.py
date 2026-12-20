@@ -1,3 +1,4 @@
+import os
 import csv
 from pathlib import Path
 
@@ -373,9 +374,10 @@ def test_extract_reference_text_uses_pdftotext_for_pdf(tmp_path):
     (kb / "domain-brief.md").write_text("# Domain Brief\n", encoding="utf-8")
     pdf = tmp_path / "references" / "paper.pdf"
     pdf.parent.mkdir()
-    source_pdf = Path("/Users/niuyiming/harnessts/ecg/references/ECG5000_literature_review_cn.pdf")
-    if not source_pdf.exists():
-        pytest.skip("workspace smoke PDF is not available")
+    smoke_pdf = os.environ.get("TS_HARNESS_SMOKE_PDF")
+    if not smoke_pdf or not Path(smoke_pdf).exists():
+        pytest.skip("set TS_HARNESS_SMOKE_PDF to an ECG5000 reference PDF to run this smoke test")
+    source_pdf = Path(smoke_pdf)
     pdf.write_bytes(source_pdf.read_bytes())
 
     refs = scan_references(tmp_path)

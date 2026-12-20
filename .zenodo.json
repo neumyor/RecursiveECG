@@ -1,0 +1,19 @@
+{
+  "title": "RecursiveECG: Evidence-Driven Agent for Recursive Refinement of ECG Classifiers",
+  "upload_type": "software",
+  "description": "<p>Source code of RecursiveECG, the evidence-driven LLM-as-Designer framework accompanying the KDD 2027 paper \"Failures Reveal What Metrics Miss: An Evidence-Driven Agent for Recursive Refinement of ECG Classifiers\".</p>",
+  "creators": [
+    {"name": "Deng, Jinliang", "affiliation": "Beihang University"},
+    {"name": "Niu, Yiming", "affiliation": "Beihang University"},
+    {"name": "Pan, Yibo", "affiliation": "Beihang University"},
+    {"name": "Shao, Zhiqi", "affiliation": "Chongqing University"},
+    {"name": "Luo, Qin", "affiliation": "Fuwai Hospital"},
+    {"name": "Tong, Yongxin", "affiliation": "Beihang University"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["ECG analysis", "time-series classification", "large language models", "autonomous model refinement", "evidence grounding", "KDD 2027"],
+  "related_identifiers": [
+    {"identifier": "10.1145/3862868.3871617", "relation": "isSupplementTo", "scheme": "doi", "resource_type": "publication-conferencepaper"}
+  ]
+}
